@@ -1,0 +1,1 @@
+La primera vez que intente instalr cywing me salio un error de conexion de la pagina, negandome la entradaa dicha pagina
